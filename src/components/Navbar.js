@@ -103,6 +103,15 @@ function NavBar() {
               </Nav.Link>
             </Nav.Item>
 
+            <Nav.Item>
+              <Nav.Link
+                as={Link}
+                to="/help"
+                onClick={() => updateExpanded(false)}
+              >
+                <CgFileDocument style={{ marginBottom: "2px" }} /> Help
+              </Nav.Link>
+            </Nav.Item>
 
             <Nav.Item>
               <Nav.Link
