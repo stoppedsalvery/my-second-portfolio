@@ -1,0 +1,125 @@
+.help-container {
+  min-height: 100vh;
+  padding: 120px 20px 80px;
+  color: white;
+  background: transparent;
+}
+
+.help-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.help-content h1 {
+  text-align: center;
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.help-subtitle {
+  text-align: center;
+  font-size: 18px;
+  color: #c5c5c5;
+  margin-bottom: 40px;
+}
+
+.help-search {
+  display: block;
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 50px;
+  border: 1px solid #623686;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.help-search::placeholder {
+  color: #b8b8b8;
+}
+
+.help-search:focus {
+  border-color: #c770f0;
+  box-shadow: 0 0 10px rgba(199, 112, 240, 0.3);
+}
+
+.help-content h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 18px;
+}
+
+.faq-item {
+  padding: 22px;
+  border: 1px solid rgba(199, 112, 240, 0.3);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-3px);
+  border-color: #c770f0;
+}
+
+.faq-item h3 {
+  font-size: 19px;
+  color: #c770f0;
+  margin-bottom: 10px;
+}
+
+.faq-item p {
+  font-size: 15px;
+  color: #d0d0d0;
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+.help-contact {
+  text-align: center;
+  margin-top: 60px;
+  padding: 35px 20px;
+  border-radius: 15px;
+  background: rgba(199, 112, 240, 0.08);
+}
+
+.help-contact p {
+  color: #d0d0d0;
+  margin-bottom: 25px;
+}
+
+.help-contact a {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 8px;
+  background: #623686;
+  color: white;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.help-contact a:hover {
+  background: #c770f0;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .help-content h1 {
+    font-size: 34px;
+  }
+
+  .help-content h2 {
+    font-size: 22px;
+  }
+
+  .help-container {
+    padding-top: 100px;
+  }
+}
