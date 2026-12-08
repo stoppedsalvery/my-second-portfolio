@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/my-second-portfolio/static/css/main.b08515ab.css",
-    "main.js": "/my-second-portfolio/static/js/main.12df11dc.js",
+    "main.css": "/my-second-portfolio/static/css/main.8ea8f813.css",
+    "main.js": "/my-second-portfolio/static/js/main.2043b696.js",
     "static/js/453.ace21015.chunk.js": "/my-second-portfolio/static/js/453.ace21015.chunk.js",
     "static/media/leaf.png": "/my-second-portfolio/static/media/leaf.ff2616f664c8c0ceab91.png",
     "static/media/emotion.png": "/my-second-portfolio/static/media/emotion.eabfc16e7a146ab15778.png",
@@ -41,12 +41,12 @@
     "static/media/MUI.svg": "/my-second-portfolio/static/media/MUI.4cc8e67288fab7f3ae7b7d8449ec35d7.svg",
     "static/media/Haskell.svg": "/my-second-portfolio/static/media/Haskell.084122e02bec646ad186861642137932.svg",
     "static/media/Firebase.svg": "/my-second-portfolio/static/media/Firebase.de3da3a4068963dd30fc0f885f170428.svg",
-    "main.b08515ab.css.map": "/my-second-portfolio/static/css/main.b08515ab.css.map",
-    "main.12df11dc.js.map": "/my-second-portfolio/static/js/main.12df11dc.js.map",
+    "main.8ea8f813.css.map": "/my-second-portfolio/static/css/main.8ea8f813.css.map",
+    "main.2043b696.js.map": "/my-second-portfolio/static/js/main.2043b696.js.map",
     "453.ace21015.chunk.js.map": "/my-second-portfolio/static/js/453.ace21015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b08515ab.css",
-    "static/js/main.12df11dc.js"
+    "static/css/main.8ea8f813.css",
+    "static/js/main.2043b696.js"
   ]
 }
