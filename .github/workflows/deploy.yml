@@ -1,5 +1,6 @@
 
 name: Deploy React Portfolio
+# Automatic deployment when master is updated
 
 on:
   push:
